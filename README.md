@@ -1,68 +1,32 @@
-# 👋🏾 Hey there, Code Traveler! Welcome to Victor’s Dev Universe 🚀  
+# Victor Moyinoluwa Ayenikanju
 
-Hi! I’m **Victor Moyinoluwa Ayenikanju** – your friendly neighborhood **Developer Advocate** (and unofficial tour guide through the maze of my GitHub repos).  
-Think of me as the person who brings coffee, memes, and clarity to your code journey ☕✨.  
+**IT Business Analyst · Healthcare Systems Implementation**
 
-I live at the intersection of **DevOps, Developer Education, and Real-World Problem Solving**. Here you’ll find my **projects**, **resources**, **research**, and a dash of Nigerian ingenuity 🟩⬜🟩.  
+I help healthcare teams turn clinical and insurance workflows into software requirements, acceptance tests and rollout plans. My work spans electronic medical records, claims processing and health programme reporting. I’ve trained more than 800 healthcare providers and supported over 1,000 users.
 
+[LinkedIn](https://www.linkedin.com/in/victor-ayenikanju/) · [Systems analyst portfolio](https://github.com/vick4infotech/Analyst-portfolio) · Open to international relocation
 
-## 🌍 About This Place  
+## Selected projects
 
-This GitHub isn’t just a repo dump. It’s a **developer playground** where:  
+| Project | What to explore |
+| --- | --- |
+| [HealthCover Nigeria ERP](https://github.com/vick4infotech/HMO-Regulatory-) | A front-end prototype for health insurance administration. Follow a claim through review and compare the workspaces for providers, insurers and regulators. |
+| [ServiceDesk Pro](https://github.com/vick4infotech/ServiceDesk) | A support application with fictional records. The [PostgreSQL schema](https://github.com/vick4infotech/ServiceDesk/blob/main/database/schema.sql) shows how records and their event histories fit together. |
+| [HiDonor](https://github.com/vick4infotech/HiDonor-V2) | A tool for NGOs to compare donor requirements with their own capabilities, identify gaps and draft proposals. Explore the [FastAPI backend](https://github.com/vick4infotech/HiDonor-V2/tree/main/backend). |
+| [Book Management API](https://github.com/vick4infotech/fastapi-book-project) | A compact Python project demonstrating REST endpoints, input validation and error handling. |
 
-- You’ll find **production-grade systems** (HiCare, Abujalet, Competition Management System).  
-- You’ll bump into **learning materials** I’ve curated or built (Python, React, Blockchain DevOps, youth empowerment resources).  
-- You’ll discover how **developers work** — because I also research dev workflows, tools, and pain points (yes, I’m the nerd with the clipboard 📋).  
+## How I approach a system change
 
+Consider a duplicate claim check. Before implementation, I work with claims staff to define what counts as a duplicate and when a corrected submission should be accepted. I turn those decisions into test cases, then use them during user acceptance testing and staff training.
 
-## 🧑🏾‍💻 A Little About Me  
+| Example test case | Expected behaviour |
+| --- | --- |
+| A provider submits the same claim twice | Flag the second submission and show the original reference for review. |
+| A provider corrects a returned claim | Link the revision to the original and retain the review history. |
+| Two valid services occur on the same date | Check the service details before treating the claims as duplicates. |
 
-- **Current Role**: Developer Advocate (aka your developer translator, problem solver, and vibe curator).  
-- **Technical Toolbox**: Python, React, CI/CD, AWS, Google Cloud, Docker, Kubernetes, SQL, IT Security, Data Protection.  
-- **Projects That Pop**:
-  - 🩺 **HiCare** – Health information management system built with Python + React + DevOps principles.
-  - 🚌 **Abujalet** – Smart local transit & logistics system prototype.  
-  - 🏆 **Competition Management System** – Manages events, participants, scoring, and analytics.  
-- **Community Work**: Teaching Python for Blockchain Development, mentoring youth in IT, building developer communities.  
+## Tools I use
 
-## 📬 How to Reach Me
-
-💌 Email: vick4infotech@gmail.com
-
-🌐 LinkedIn: linkedin.com/in/victor-ayenikanju
-
-📝 Blog / Research: coming soon…
-
-📍 Based in Nigeria – working globally.
-
-
-## 🗺️ How to Navigate My GitHub (Like a Pro)  
-
-- **Pinned Repos**: Start here. They’re my “front-page news.”  
-- **Issues Tab**: Where we discuss bugs, ideas, and sometimes existential crises in code.  
-- **Wiki/Docs**: Tutorials, installation guides, and project background stories.  
-- **Discussions**: Open, friendly, and meme-friendly zone for chatting about features, tools, and dev-life hacks.  
-
-
-## 🤝 Contributing (Aka Join the Party 🎉)  
-
-Contributions are welcome — from bug fixes to feature suggestions to adding cool README emojis.  
-Here’s the secret handshake:  
-
-```bash
-# Fork my repo
-git fork victormoyinoluwa/project-name
-
-# Create a new branch
-git checkout -b feature/your-awesome-idea
-
-# Make changes and commit
-git commit -m "Added a feature that will blow minds 🤯"
-
-# Push and open a Pull Request
-git push origin feature/your-awesome-idea
-
-
-
-
-
+- **Analysis and reporting** — SQL, PostgreSQL, Python, Power BI, Excel and DHIS2
+- **Application development** — FastAPI, React, Next.js and TypeScript
+- **Implementation** — Process mapping, acceptance criteria, user acceptance testing, go-live support and training
