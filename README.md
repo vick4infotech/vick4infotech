@@ -13,7 +13,6 @@ I help healthcare teams turn clinical and insurance workflows into software requ
 | [HealthCover Nigeria ERP](https://github.com/vick4infotech/HMO-Regulatory-) | A front-end prototype for health insurance administration. Follow a claim through review and compare the workspaces for providers, insurers and regulators. |
 | [ServiceDesk Pro](https://github.com/vick4infotech/ServiceDesk) | A support application with fictional records. The [PostgreSQL schema](https://github.com/vick4infotech/ServiceDesk/blob/main/database/schema.sql) shows how records and their event histories fit together. |
 | [HiDonor](https://github.com/vick4infotech/HiDonor-V2) | A tool for NGOs to compare donor requirements with their own capabilities, identify gaps and draft proposals. Explore the [FastAPI backend](https://github.com/vick4infotech/HiDonor-V2/tree/main/backend). |
-| [Book Management API](https://github.com/vick4infotech/fastapi-book-project) | A compact Python project demonstrating REST endpoints, input validation and error handling. |
 
 ## How I approach a system change
 
